@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Siril outputs
+process/
+*.fit
+*.fits
+*.seq
+*.ser
+*.lst
+
+# Logs and generated reports
+*.log
+*.csv
+*.json
+
+# Editors
+.vscode/
+.idea/
